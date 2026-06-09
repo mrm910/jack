@@ -1,7 +1,5 @@
-function book(){
-document.querySelector("#contact").scrollIntoView({behavior:"smooth"});
-}
-function submitForm(e){
-e.preventDefault();
-alert("Thanks! Your service request has been received.");
-}
+document.querySelector("form").addEventListener("submit", function(e) {
+  e.preventDefault();
+  alert("Request submitted! We will contact you soon.");
+  this.reset();
+});

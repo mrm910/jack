@@ -1,56 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HomePro Services</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home Services</title>
+  <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
+
 <header>
-  <div class="logo">HomePro</div>
-  <nav>
-    <a href="#services">Services</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <h1>Reliable Home Services</h1>
+  <p>Plumbing • HVAC • Appliance Repair</p>
+  <a href="#contact" class="btn">Request Service</a>
 </header>
 
-<section class="hero">
-  <div>
-    <h1>Your Home. Our Expertise.</h1>
-    <p>Reliable repairs, cleaning, maintenance, and improvement services from trusted professionals.</p>
-    <button onclick="book()">Book a Service</button>
+<section class="services">
+  <h2>Our Services</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Plumbing</h3>
+      <p>Leaks, faucets, drains, and full system repairs.</p>
+    </div>
+
+    <div class="card">
+      <h3>HVAC</h3>
+      <p>Heating and cooling installation and repair.</p>
+    </div>
+
+    <div class="card">
+      <h3>Appliance Repair</h3>
+      <p>Washers, dryers, refrigerators, ovens, and more.</p>
+    </div>
   </div>
 </section>
 
-<section id="services">
-<h2>Our Services</h2>
-<div class="cards">
-  <div class="card"><h3>Plumbing</h3><p>Leaks, fixtures, pipes, and emergency repairs.</p></div>
-  <div class="card"><h3>Electrical</h3><p>Safe installations and home electrical solutions.</p></div>
-  <div class="card"><h3>Cleaning</h3><p>Deep cleaning and regular home care.</p></div>
-  <div class="card"><h3>Repairs</h3><p>General maintenance and handyman work.</p></div>
-</div>
+<section class="about">
+  <h2>Why Choose Us</h2>
+  <p>
+    Fast response, transparent pricing, and experienced technicians.
+    We focus on getting your home systems working the same day whenever possible.
+  </p>
 </section>
 
-<section id="about">
-<h2>Why Choose Us</h2>
-<p>Experienced technicians, transparent pricing, and quality work you can trust.</p>
-</section>
+<section id="contact" class="contact">
+  <h2>Request Service</h2>
 
-<section id="contact">
-<h2>Contact</h2>
-<form onsubmit="submitForm(event)">
-<input placeholder="Your Name" required>
-<input placeholder="Phone Number" required>
-<textarea placeholder="Tell us what you need"></textarea>
-<button>Send Request</button>
-</form>
+  <form>
+    <input type="text" placeholder="Your Name" required />
+    <input type="text" placeholder="Phone Number" required />
+    <textarea placeholder="Describe your issue..." required></textarea>
+    <button type="submit">Submit Request</button>
+  </form>
 </section>
 
 <footer>
-<p>© 2026 HomePro Services</p>
+  <p>© 2026 Home Services. All rights reserved.</p>
 </footer>
 
 <script src="script.js"></script>
