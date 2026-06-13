@@ -1,77 +1,26 @@
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  color: #222;
-  line-height: 1.5;
-}
 
-header {
-  background: #0f172a;
-  color: white;
-  text-align: center;
-  padding: 80px 20px;
-}
-
-header h1 {
-  font-size: 40px;
-  margin-bottom: 10px;
-}
-
-.btn {
-  display: inline-block;
-  margin-top: 20px;
-  padding: 12px 20px;
-  background: #22c55e;
-  color: white;
-  text-decoration: none;
-  border-radius: 6px;
-}
-
-.services, .about, .contact {
-  padding: 60px 20px;
-  text-align: center;
-}
-
-.grid {
-  display: flex;
-  gap: 20px;
-  justify-content: center;
-  flex-wrap: wrap;
-}
-
-.card {
-  width: 250px;
-  padding: 20px;
-  border: 1px solid #ddd;
-  border-radius: 10px;
-  background: #f9fafb;
-}
-
-.contact form {
-  max-width: 400px;
-  margin: auto;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-input, textarea {
-  padding: 10px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-}
-
-button {
-  padding: 12px;
-  background: #0f172a;
-  color: white;
-  border: none;
-  cursor: pointer;
-  border-radius: 5px;
-}
-
-footer {
-  text-align: center;
-  padding: 20px;
-  background: #f1f5f9;
-}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,Arial,sans-serif;background:#eef4f8;color:#0f172a}
+.header{display:flex;justify-content:space-between;align-items:center;padding:20px 5%;background:#edf3f7}
+.logo{display:flex;align-items:center;gap:15px}
+.icon{background:#0b57b7;color:white;padding:15px;border-radius:14px}
+.logo p{color:#64748b}
+nav a{margin:0 15px;text-decoration:none;color:#334155;font-weight:600}
+.btn{background:#f59e0b;padding:14px 24px;border-radius:12px;text-decoration:none;color:black;font-weight:700}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;padding:80px 5%;background:linear-gradient(90deg,#0a4ea4,#3093e7)}
+.hero h1{font-size:72px;color:white;line-height:1.1;margin:20px 0}
+.hero h1 span{color:#ff9f0a}
+.hero p{color:white;font-size:22px}
+.hero-image img{width:100%;border-radius:28px;display:block}
+.verified{color:white;border:1px solid rgba(255,255,255,.4);padding:10px 18px;border-radius:50px}
+.actions{margin-top:30px;display:flex;gap:15px}
+.secondary{background:transparent;color:white;border:1px solid white}
+.services,.quote{padding:80px 5%}
+.services h2,.quote h2{text-align:center;font-size:48px;margin-bottom:40px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.card{background:white;padding:40px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.08);font-size:24px;font-weight:600}
+form{background:white;padding:30px;border-radius:20px;max-width:900px;margin:auto;display:grid;gap:15px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+input,textarea,select{padding:15px;border:1px solid #dbe3ea;border-radius:10px}
+button{background:#f59e0b;border:none;padding:15px;border-radius:10px;font-size:18px;font-weight:700}
+footer{background:#0f172a;color:white;padding:50px 5%;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:20px}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.hero h1{font-size:48px}footer{grid-template-columns:1fr 1fr}}

@@ -1,63 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Home Services</title>
-  <link rel="stylesheet" href="style.css"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home Services Website Template</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-  <h1>Reliable Home Services</h1>
-  <p>Plumbing • HVAC • Appliance Repair</p>
-  <a href="#contact" class="btn">Request Service</a>
+<!-- EDIT COMPANY NAME HERE -->
+<!-- EDIT LOGO HERE -->
+<!-- EDIT PHONE NUMBER HERE -->
+<!-- EDIT HERO IMAGE PATH HERE -->
+
+<header class="header">
+  <div class="logo">
+    <div class="icon">🔧</div>
+    <div>
+      <h2>[COMPANY NAME]</h2>
+      <p>TRUSTED LOCAL PROS</p>
+    </div>
+  </div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+  <a class="btn">Request Quote</a>
 </header>
 
-<section class="services">
-  <h2>Our Services</h2>
-
-  <div class="grid">
-    <div class="card">
-      <h3>Plumbing</h3>
-      <p>Leaks, faucets, drains, and full system repairs.</p>
+<section class="hero">
+  <div class="hero-text">
+    <span class="verified">✓ Verified</span>
+    <h1>One trusted team for <span>every home need</span></h1>
+    <p>Plumbing, HVAC, electrical, appliance repair, landscaping and more.</p>
+    <div class="actions">
+      <a class="btn">Get Free Quote</a>
+      <a class="btn secondary">See Services</a>
     </div>
+  </div>
 
-    <div class="card">
-      <h3>HVAC</h3>
-      <p>Heating and cooling installation and repair.</p>
-    </div>
-
-    <div class="card">
-      <h3>Appliance Repair</h3>
-      <p>Washers, dryers, refrigerators, ovens, and more.</p>
-    </div>
+  <div class="hero-image">
+      <img src="images/hero.jpg" alt="Hero Image">
   </div>
 </section>
 
-<section class="about">
-  <h2>Why Choose Us</h2>
-  <p>
-    Fast response, transparent pricing, and experienced technicians.
-    We focus on getting your home systems working the same day whenever possible.
-  </p>
+<section class="services">
+<h2>Every service your home needs</h2>
+<div class="cards">
+<div class="card">Plumbing</div>
+<div class="card">HVAC</div>
+<div class="card">Electrical</div>
+<div class="card">Appliance Repair</div>
+<div class="card">Landscaping</div>
+<div class="card">Lawn Care</div>
+<div class="card">Gardening</div>
+<div class="card">Licensed & Insured</div>
+</div>
 </section>
 
-<section id="contact" class="contact">
-  <h2>Request Service</h2>
-
-  <form>
-    <input type="text" placeholder="Your Name" required />
-    <input type="text" placeholder="Phone Number" required />
-    <textarea placeholder="Describe your issue..." required></textarea>
-    <button type="submit">Submit Request</button>
-  </form>
+<section class="quote">
+<h2>Request a Quote</h2>
+<form>
+<input placeholder="Full Name">
+<input placeholder="Email">
+<select><option>Select Service</option></select>
+<textarea placeholder="Describe your issue"></textarea>
+<button>Send Request</button>
+</form>
 </section>
 
 <footer>
-  <p>© 2026 Home Services. All rights reserved.</p>
+<div>
+<h3>[COMPANY NAME]</h3>
+<p>Replace this company description with your own.</p>
+</div>
+<div>
+<h4>Company</h4>
+<p>About<br>Services<br>Contact</p>
+</div>
+<div>
+<h4>Legal</h4>
+<p>Terms<br>Privacy<br>Refund Policy</p>
+</div>
+<div>
+<h4>Contact</h4>
+<p>[PHONE NUMBER]</p>
+</div>
 </footer>
 
-<script src="script.js"></script>
 </body>
 </html>
